@@ -1,27 +1,47 @@
-# 💫 About Me:
-Saya adalah mahasiswa Teknik Informatika yang tertarik pada teknologi dan pengembangan website. <br>Saat ini sedang mempelajari Front-End Development dan mengembangkan kemampuan untuk membuat <br>Sebuah website modern dan responsif.
+# Hi, I'm Mohammad Watsiq Billah 👋
 
+### Informatics Engineering Student | Learning Front-End Development
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mhdwtsqbllh) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/mohammadwatsiqbillah) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/@ Mohammad-Watsiq-Billah) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammadwatsiqbillah@gmail.com) 
+## 💫 About Me
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=watsiqbllh-dev&theme=neon&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=watsiqbllh-dev&theme=neon&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=watsiqbllh-dev&theme=neon&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+I am an **Informatics Engineering** student with an interest in technology and web development.
+I am currently learning **Front-End Development** and building my skills to create modern, responsive, and user-friendly websites.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=watsiqbllh-dev&theme=neon&no-frame=true&no-bg=false&margin-w=4)
+- 🎓 Major: Informatics Engineering
+- 🌱 Currently learning: Front-End Development
+- 🎯 Goal: to build modern and responsive websites
+- 📫 Email: mohammadwatsiqbillah@gmail.com
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 💻 Tech Stack
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=watsiqbllh-dev&limit=5&theme=neon&combine_all_yearly_contributions=true)
+**Languages**
 
----
-[![](https://komarev.com/ghpvc/?username=watsiqbllh-dev&icon=4&color=0)](https://visitcount.itsvg.in)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=FFDD54)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Frameworks and Design Tools**
+
+![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF)
+![Canva](https://img.shields.io/badge/Canva-00C4CC)
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=watsiqbllh-dev&theme=radical)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=watsiqbllh-dev&theme=radical)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=watsiqbllh-dev&theme=neon&hide_border=true)
+
+## 🌐 Connect With Me
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/mhdwtsqbllh)
+[![Pinterest](https://img.shields.io/badge/Pinterest-E60023?logo=pinterest&logoColor=white)](https://pinterest.com/mohammadwatsiqbillah)
+[![CodePen](https://img.shields.io/badge/CodePen-000000?logo=codepen&logoColor=white)](https://codepen.io/Mohammad-Watsiq-Billah)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammadwatsiqbillah@gmail.com)
